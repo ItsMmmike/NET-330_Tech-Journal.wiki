@@ -39,9 +39,12 @@ The completed network should look similar to below:
 ### Configuring Access/Trunk Ports on a Cisco Switch
 
 ### Configuring interfaces in "ranges"
+In order to configure a range of interfaces on a Cisco Switch/Router, you first need to be in Global Config Mode or `>Router(config)` mode. From here, you can run the following command to select a range of ports to configure:
+* `(config)interface range FastEthernet 0/x-y`
 
-
-### Configuring Routing on a L3 Switch
+### Configuring VLAN Routing on a L3 Switch
+To configure VLAN routing on a L3 Switch, first login and enter `(config)` mode. From here you can run the following commands 
+*
 
 
 * Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
