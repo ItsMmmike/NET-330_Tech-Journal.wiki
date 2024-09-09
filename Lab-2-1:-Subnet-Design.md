@@ -40,8 +40,17 @@ The completed network should look similar to below:
 * `end` - Exits the configuration settings and returns to EXEC mode
 * `do <command_name_here>` - Allows you to run EXEX-Level commands in any configuration mode.
 
+***
 
 ### Creating VLANs on a Cisco Switch
+To create a new VLAN on a Cisco Switch:
+* First navigate to `>Router(config)#` mode
+* To create/select a new VLAN the command `vlan <VLAN_Number>`
+* To name a new VLAN, type `name <VLAN_Name>` in the VLAN configuration mode (Ex. `>Router(config-vlan)#`
+
+### Deleting VLANs on a Cisco Switch
+* To delete a VLAN, first navigate to (config) mode
+* Then run `no vlan <VLAN_Number>` to delete the selected VLAN
 
 ### Configuring Access/Trunk Ports on a Cisco Switch
 The following steps can be used to configure Access/Trunk Ports on a Cisco Switch:
@@ -51,17 +60,13 @@ The following steps can be used to configure Access/Trunk Ports on a Cisco Switc
 4. `no shutdown` - Ensures that the port is enabled
 5. Use `End` + `Copy run start` to save config for the next time the device reboots
 
-
 ### Configuring interfaces in "ranges"
 In order to configure a range of interfaces on a Cisco Switch/Router, you first need to be in Global Config Mode or `>Router(config)#` mode. From here, you can run the following command to select a range of ports to configure:
 * `(config)interface range FastEthernet 0/x-y`
 
 ### Configuring VLAN Routing on a L3 Switch
-To configure VLAN routing on a L3 Switch, first login and enter `(config)` mode. From here you can run the following commands 
-*
-
-
-* Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
-* Commands to create VLANS on switch
-* Setting access and trunk ports on switch
-* Configure interfaces in "ranges"
+To configure VLAN routing on a L3 Switch, first login and enter `(config)` mode. From here you can run the following commands:
+* `ip routing` - Enables the routing functionality on a L3 Switch
+* `interface vlan <VLAN_Number>` - Enters VLAN interface configuration mode
+* `ip address <IP_Address> <Subnet_Mask>` - Sets the IP Address for the specified VLAN on a routing switch
+> Note: This config only works on L3 switches that act as the gateway for a VLAN.
