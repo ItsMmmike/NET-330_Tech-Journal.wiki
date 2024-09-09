@@ -1,7 +1,7 @@
 # NET-330-01: Network Design
 
 ### Course Description:
-(Description Goes Here)
+This course examines the basic principles and methodologies used in the design of both local and wide area networks. Topics include network options analysis, component and protocol selection, performance considerations and RFP development.
 
 ### Table of Contents:
 * [[Week 1]]
