@@ -5,6 +5,7 @@
 
 ### Table of Contents:
 * [[Week 1]]
+* [[Week 2]]
 ***
 * [[Labs]]
 * [[Notes & Documentation]]
