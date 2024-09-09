@@ -5,6 +5,7 @@ In this lab, we use VLSM to design and build a network in Packet Tracer to meet 
 
 ## Materials:
 * Cisco Packet Tracer
+* Packet Tracer Lab Starter File
 
 ## Objective:
 
@@ -23,11 +24,26 @@ VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address
 
 The completed network should look similar to below:
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/258b59d1-d53c-4fa9-a08f-200b7ff0bb14)
 
 
 ===
 ## Working Notes/Documentation:
+
+### Navigating Modes on a Cisco Switch/Router
+* `enable` - Elevates user access to "privileged" or EXEC mode (Allows you to configure your router/switch)
+* `configure terminal` - Changes the terminal to "global config mode" (Config Menu)
+
+### Creating VLANs on a Cisco Switch
+
+### Configuring Access/Trunk Ports on a Cisco Switch
+
+### Configuring interfaces in "ranges"
+
+
+### Configuring Routing on a L3 Switch
+
+
 * Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
 * Commands to create VLANS on switch
 * Setting access and trunk ports on switch
