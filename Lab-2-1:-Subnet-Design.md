@@ -26,7 +26,7 @@ The completed network should look similar to below:
 (Screenshot)
 
 
-==
+===
 ## Working Notes/Documentation:
 * Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
 * Commands to create VLANS on switch
