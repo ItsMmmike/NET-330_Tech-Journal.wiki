@@ -31,15 +31,29 @@ The completed network should look similar to below:
 ## Working Notes/Documentation:
 
 ### Navigating Modes on a Cisco Switch/Router
-* `enable` - Elevates user access to "privileged" or EXEC mode (Allows you to configure your router/switch)
-* `configure terminal` - Changes the terminal to "global config mode" (Config Menu)
+> Note: You can typically determine what mode your are in by looking at the Terminal Prompt Window.
+* `enable` - Elevates user access to "privileged" or EXEC mode `>Router#` (Allows you to configure your router/switch)
+* `configure terminal` - Changes the terminal to "global config mode" `>Router(config)#` (Config Menu)
+* `interface <interface_name_here>` - Enters the configuration menu for the selected interface (must be in ">Router(config)#" mode) --> **Terminal Prompt should look similar to this: `>Router(config-if)#`
+
+* `exit` - Command used to exit out of the current mode or setting
+* `end` - Exits the configuration settings and returns to EXEC mode
+* `do <command_name_here>` - Allows you to run EXEX-Level commands in any configuration mode.
+
 
 ### Creating VLANs on a Cisco Switch
 
 ### Configuring Access/Trunk Ports on a Cisco Switch
+The following steps can be used to configure Access/Trunk Ports on a Cisco Switch:
+1. First navigate to Global Config Mode or `>Router(config)#`
+2. Use the command: `interface <interface_name_here>` to select an interface (or interface range) to configure.
+3. `switchport mode <access>/<trunk>` - Command used to change
+4. `no shutdown` - Ensures that the port is enabled
+5. Use `End` + `Copy run start` to save config for the next time the device reboots
+
 
 ### Configuring interfaces in "ranges"
-In order to configure a range of interfaces on a Cisco Switch/Router, you first need to be in Global Config Mode or `>Router(config)` mode. From here, you can run the following command to select a range of ports to configure:
+In order to configure a range of interfaces on a Cisco Switch/Router, you first need to be in Global Config Mode or `>Router(config)#` mode. From here, you can run the following command to select a range of ports to configure:
 * `(config)interface range FastEthernet 0/x-y`
 
 ### Configuring VLAN Routing on a L3 Switch
