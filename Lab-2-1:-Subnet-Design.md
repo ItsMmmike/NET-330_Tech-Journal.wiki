@@ -69,4 +69,5 @@ To configure VLAN routing on a L3 Switch, first login and enter `(config)` mode.
 * `ip routing` - Enables the routing functionality on a L3 Switch
 * `interface vlan <VLAN_Number>` - Enters VLAN interface configuration mode
 * `ip address <IP_Address> <Subnet_Mask>` - Sets the IP Address for the specified VLAN on a routing switch
+* `no shutdown` - Ensures that the interface is enabled
 > Note: This config only works on L3 switches that act as the gateway for a VLAN.
