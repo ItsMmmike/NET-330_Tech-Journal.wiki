@@ -6,6 +6,8 @@ This course examines the basic principles and methodologies used in the design o
 ### Table of Contents:
 * [[Week 1]]
 * [[Week 2]]
+* [[Week 3]]
+* [[Week 4]]
 ***
 * [[Labs]]
 * [[Notes & Documentation]]
