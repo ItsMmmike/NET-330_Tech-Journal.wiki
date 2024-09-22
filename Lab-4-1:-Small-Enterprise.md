@@ -42,7 +42,7 @@ For this Assignment, our group was responsible for configuring the "Yonder" Dist
 > Note: This can only be done on Cisco L3 Switch or Router
 
 ### Configuring Trunk Ports (with VLANs)
-* `(config)#int <interface-name>
+* `(config)#int <interface-name>`
 * `(config-if)#switchport mode trunk` --> (This configures the port for trunking traffic)
 * `(config-if)#switchport trunk encapsulation dot1q` --> (This enables the trunk port to send/recieve VLAN traffic)
 
