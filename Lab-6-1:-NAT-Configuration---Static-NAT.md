@@ -19,6 +19,10 @@ The completed lab environment should look similar to below:
 ===
 ## Working Notes/Documentation:
 
+### Setting NAT interfaces
+
+
+### Commands for static NAT with example
 
 
 ### Router 1 config
