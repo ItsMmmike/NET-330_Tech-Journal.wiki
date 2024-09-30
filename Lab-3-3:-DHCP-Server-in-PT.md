@@ -13,5 +13,11 @@
 ===
 ## Working Notes/Documentation:
 
-### Note-Title-Goes-Here
+### How to Create Pools on a Packet Tracer DHCP Server
+(info here)
+
+### Working with ServerPool
+(info here)
+
+### Assigning IP Helper Address
 (info here)
