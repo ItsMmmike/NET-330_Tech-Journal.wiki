@@ -24,5 +24,36 @@ VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address | DHCP Pool
 ===
 ## Working Notes/Documentation:
 
+### Configuring the "Hospital-Router" - Border L3 Switch
+===
+### Setting Switch/Router Hostname
+* `(config)# hostname Hospital-Router`
+
+### Configure VLANs
+* (config)# vlan 10
+  * (config-vlan)# name Clinic
+* (config)# vlan 20
+  * (config-vlan)# name Visitor
+* (config)# vlan 30
+  * (config-vlan)# name Office
+* (config)# vlan 40
+  * (config-vlan)# name Counseling
+
+<!--- (^^can this be format as a chart??) -->
+
+### Enable Routing on L3 Switch
+* `# ip routing`
+
+### Setting up a Default Gateway IP for each VLAN Interface
+* `ena` > `conf t` > `int vlan <vlan number>` > `ip address <IP_Address> <Subnet_Mask>`
+* `ip helper-address <DHCP-Server-IP>`
+* `no shut` <-- Very Important!!
+
+### Configuring Trunk Ports
+* `ena` > `conf t` > `int <int-name>` > `switchport trunk encapsulation dot1q` > `switchport mode trunk`
+
+<!--- ^^Provide table of trunk ports used + assigned here??? -->
+
+
 ### Note-Title-Goes-Here
 (info here)
