@@ -18,8 +18,10 @@ VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address | DHCP Pool
 40 | Counseling | 150 | 10.20.6.0 | /24 | 10.20.6.1 | 10.20.6.2 - 10.20.6.160
 1 | Default Subnet | 150 | 10.20.7.0 | /24 | 10.20.7.1 | 10.20.7.1 - 10.20.7.160
 
-(brief lab details here)
-(Screenshot)
+The completed network should look similar to below:
+
+![image](https://github.com/user-attachments/assets/3d95be17-e9b2-4faf-9e7b-bfabbb9d1045)
+
 
 ===
 ## Working Notes/Documentation:
@@ -30,14 +32,20 @@ VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address | DHCP Pool
 * `(config)# hostname Hospital-Router`
 
 ### Configure VLANs
-* (config)# vlan 10
-  * (config-vlan)# name Clinic
-* (config)# vlan 20
-  * (config-vlan)# name Visitor
-* (config)# vlan 30
-  * (config-vlan)# name Office
-* (config)# vlan 40
-  * (config-vlan)# name Counseling
+Here I configured the following VLANs:
+
+VLAN | VLAN_NAME
+-- | --
+10 | Clinic
+20 | Visitor
+30 | Office
+40 | Counseling
+1 | Default Subnet
+
+
+I created the new VLANs on the L3 Switch using the commands:
+* `(config)# vlan <VLAN-Number>`
+* `(config-vlan)# name <VLAN-Name>`
 
 <!--- (^^can this be format as a chart??) -->
 
@@ -51,8 +59,15 @@ VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address | DHCP Pool
 
 ### Configuring Trunk Ports
 * `ena` > `conf t` > `int <int-name>` > `switchport trunk encapsulation dot1q` > `switchport mode trunk` > `no shut`
-
+> Note: Here, I configured the following interfaces (`Fa0/1 --> Data Center`, `Gi0/1 --> North-Core`, `Gi0/2 --> South-Core`)
 <!--- ^^Provide table of trunk ports used + assigned here??? -->
+
+### Save config to NVRAM
+* Lastly, I ran `copy run start` on my L3 switch to save the current running config
+
+***
+### Data Center Core Config
+
 
 
 ### Note-Title-Goes-Here
