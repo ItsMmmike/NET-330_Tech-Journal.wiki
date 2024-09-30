@@ -22,6 +22,7 @@
 ===
 ## Deliverables:
 
+### Deliverable 1:
 ![{D41ACC99-F76E-4669-A15E-4028729454C4}](https://github.com/user-attachments/assets/93ea05f6-07b8-45f8-9e7b-723de1263074)
 
-> Deliverable 1: Screenshot of me successfully accessing a Webserver (`50.0.0.1`) that was port forwarded via Static NAT.
+> Figure 1: Screenshot of me successfully accessing a Webserver (`50.0.0.1`) that was port forwarded via Static NAT.
