@@ -1,10 +1,11 @@
 # NAT Configuration - Static NAT
 
 ## Purpose:
-(info here)
+* In this lab we use Packet Tracer in order to learn how to configure Static NAT on a Cisco Router (Mapping a web server to an external Router Port).
 
 ## Materials:
-(materials-here)
+* Cisco Packet Tracer
+* Lab Packet Tracer File
 
 ## Objective:
 (brief lab details here)
@@ -13,7 +14,9 @@
 ===
 ## Working Notes/Documentation:
 
-### Note-Title-Goes-Here
+
+
+### Router 1 config
 (info here)
 
 ===
