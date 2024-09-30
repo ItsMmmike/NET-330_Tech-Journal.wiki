@@ -50,7 +50,7 @@ VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address | DHCP Pool
 * `no shut` <-- Very Important!!
 
 ### Configuring Trunk Ports
-* `ena` > `conf t` > `int <int-name>` > `switchport trunk encapsulation dot1q` > `switchport mode trunk`
+* `ena` > `conf t` > `int <int-name>` > `switchport trunk encapsulation dot1q` > `switchport mode trunk` > `no shut`
 
 <!--- ^^Provide table of trunk ports used + assigned here??? -->
 
