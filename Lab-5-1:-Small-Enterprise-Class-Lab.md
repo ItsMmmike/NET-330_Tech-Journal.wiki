@@ -68,7 +68,29 @@ I created the new VLANs on the L3 Switch using the commands:
 ***
 ### Data Center Core Config
 
+On the Data Center Core Switch, I used the following config as shown below. Not much trunk port setup was needed here as all network traffic occurred through the Default VLAN 1.
+ 
+**Setting Hostname:**
+* `ena` > `conf t` > `hostname Data-Center-Core`
+
+From here, I connected a ST Ethernet cable from `interface port Gi0/1` to the Hospital Router.
+
+### North/South Core Config
+===
+### Configuring Hostname
+* `ena` > `conf t` > `hostname North/South-Core`
+
+### Configuring VLANs
+* `ena` > `conf t` > `vlan <VLAN-Number>` > `name <VLAN-Name>`
 
 
-### Note-Title-Goes-Here
-(info here)
+### North/South Edge Switch Config
+
+
+### Additional South Core Config (Counseling)
+
+
+### Counseling Switch Config
+
+
+
