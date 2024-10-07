@@ -17,15 +17,24 @@ The completed lab environment should look similar to below:
 ## Working Notes/Documentation:
 
 ### Configuring PAT on a Cisco Router
-1. Ensure that routing has been configured and the NAT "inside" + "outside" interfaces have been defined.
+> Pre-Req: Ensure that routing has been configured and the NAT "inside" + "outside" interfaces have been defined.
 
 ```bash
-# 
+# Creating an Address Pool containing the IP addresses that the internal clients can use (pool only contains 1 address)
+R1(config)> ip nat pool <Pool-Name-Here> <Public-IP> <Public-IP-Again> netmask <Subnet-Mask-Here>
 
+# Creating an access-list used to define which Internal IPs can use the specified Public IP Pool from above
+R1(config)> access-list 1 permit <Internal-IP-Network-Address> <Reverse-Subnet-Mask-Notation>
 
+# Assign the newly created Address Pool and Access List to the inside/internal interface using NAT 
+# - (Note: Overload = Public IP can be used by up to 64,000 clients)
+R1(config)> ip nat inside source list 1 pool <Pool-Name-Here> overload
 
 ```
 
+### Verifying PAT via the NAT Table
+In order to verify if PAT is working correctly, you can use the following command below to view the router's current NAT Table:
+* `R1#show ip nat translations`
 
 ===
 ## Deliverables:
