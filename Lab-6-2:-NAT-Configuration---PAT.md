@@ -16,8 +16,16 @@ The completed lab environment should look similar to below:
 ===
 ## Working Notes/Documentation:
 
-### Commands used to configure PAT
-(info here)
+### Commands used to configure PAT on a Cisco Router
+1. Ensure that routing has been configured and the NAT "inside" + "outside" interfaces have been defined.
+
+```bash
+# 
+
+
+
+```
+
 
 ===
 ## Deliverables:
