@@ -20,7 +20,8 @@ The completed lab environment should look similar to below:
 > Pre-Req: Ensure that routing has been configured and the NAT "inside" + "outside" interfaces have been defined.
 
 ```bash
-# Creating an Address Pool containing the IP addresses that the internal clients can use (pool only contains 1 address)
+# Creating an Address Pool containing the IP addresses that the internal clients can use
+# (pool only contains 1 address)
 R1(config)> ip nat pool <Pool-Name-Here> <Public-IP> <Public-IP-Again> netmask <Subnet-Mask-Here>
 
 # Creating an access-list used to define which Internal IPs can use the specified Public IP Pool from above
