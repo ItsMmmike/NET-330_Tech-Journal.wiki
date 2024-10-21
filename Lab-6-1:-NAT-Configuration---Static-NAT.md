@@ -22,21 +22,31 @@ The completed lab environment should look similar to below:
 ### Setting NAT interfaces
 > Pre-Req: Make sure to configure the appropriate network interfaces, IP Addresses, and route on your Cisco Router before proceeding with the config below
 
-```bash
-# In order to configure a
-R1(config)>
-R1(config)>
-R1(config)>
-R1(config)>
-R1(config)>
+In order to configure NAT Rules on a given Cisco Router, we must first define our "Inside" and "Outside" NAT Interfaces:
 
+```bash
+# Configures the Internal NAT Interface
+R1(config)> interface <Internal-Network-Adapter>
+R1(config-if)> ip nat inside
+R1(config-if)> exit
+
+# Configures the External NAT Interface
+R1(config)> interface <External-Network-Adapter>
+R1(config)> ip nat outside
+R1(config-if)> exit
 ```
 
 ### Commands for static NAT with example
+> Pre-Req: Ensure that routing has been configured and the NAT "inside" + "outside" interfaces have been defined.
 
+```bash
+# Creates a new Static NAT Rule
+R1(config)> ip nat inside source static <Internal-IP-Address> <External-IP-Address>
+```
 
-### Router 1 config
-(info here)
+### Verifying Static NAT via NAT Table
+From here, you can verify your new Static NAT configuration using the command below to show the current running NAT Table:
+* `R1#show ip nat translations`
 
 ===
 ## Deliverables:
