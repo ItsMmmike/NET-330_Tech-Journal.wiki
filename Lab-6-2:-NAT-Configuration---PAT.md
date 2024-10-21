@@ -17,7 +17,7 @@ The completed lab environment should look similar to below:
 ## Working Notes/Documentation:
 
 ### Configuring PAT on a Cisco Router
-> Pre-Req: Ensure that routing has been configured and the NAT "inside" + "outside" interfaces have been defined.
+> Pre-Req: Ensure that routing has been configured and the NAT "inside" + "outside" interfaces have been defined. (**Additional config info --> [Here](https://github.com/ItsMmmike/NET-330_Tech-Journal/wiki/Lab-6-1:-NAT-Configuration---Static-NAT#setting-nat-interfaces))
 
 ```bash
 # Creating an Address Pool containing the IP addresses that the internal clients can use
