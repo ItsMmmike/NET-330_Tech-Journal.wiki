@@ -20,7 +20,17 @@ The completed lab environment should look similar to below:
 ## Working Notes/Documentation:
 
 ### Setting NAT interfaces
+> Pre-Req: Make sure to configure the appropriate network interfaces, IP Addresses, and route on your Cisco Router before proceeding with the config below
 
+```bash
+# In order to configure a
+R1(config)>
+R1(config)>
+R1(config)>
+R1(config)>
+R1(config)>
+
+```
 
 ### Commands for static NAT with example
 
