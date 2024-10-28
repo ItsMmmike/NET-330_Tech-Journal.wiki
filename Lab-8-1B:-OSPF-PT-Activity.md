@@ -1,7 +1,7 @@
 # OSPF PT Activity
 
 ## Purpose:
-* In this lab we learn how to configure and implement OSPF onto a Small Enterprise Environment
+* In this lab we learn how to configure and implement OSPF onto a Small Enterprise Environment in order to allow internal networks to be dynamically routed using the Shortest Path First (SFP) algorithm.
 
 ## Materials:
 * Cisco Packet Tracer
