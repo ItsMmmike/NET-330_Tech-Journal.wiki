@@ -2,3 +2,4 @@
 
 ***
 * [[Template_Lab]]
+* [[Week_Template]]
