@@ -13,9 +13,6 @@ The completed lab environment should look similar to below:
 
 ![{584E9C36-3CE2-43E1-A7B6-C9B1246D3A83}](https://github.com/user-attachments/assets/d12efe03-faa2-43bf-bbc8-b5885c195508)
 
-(brief lab details here)
-(Screenshot)
-
 ===
 ## Working Notes/Documentation:
 
