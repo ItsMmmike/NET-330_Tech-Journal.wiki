@@ -10,7 +10,7 @@
 ## Objective:
 The completed lab environment should look similar to below:
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/41426eea-e3f5-4dfe-afcb-26c60b8b96cf)
 
 Additionally, I used the following Routing Table to help configure the Network Environment above:
 
@@ -164,3 +164,16 @@ Copy run start
 ## Deliverables:
 
 ### Deliverable 1:
+![image](https://github.com/user-attachments/assets/9b211527-21b4-4ce9-8871-d5a0a9663b5f)
+> Figure 1: Screenshot of me successfully pinging between the East PC (10.6.20.2) using the West PC (10.6.40.2)
+
+### Deliverable 2:
+![image](https://github.com/user-attachments/assets/bf7f19de-081a-402d-b521-7f9c9749a3f0)
+
+![image](https://github.com/user-attachments/assets/6b821487-3345-4c9e-8ee8-24d21d90f17a)
+
+![image](https://github.com/user-attachments/assets/3979d05b-c8f2-43bb-8270-c82e6d07318c)
+
+![image](https://github.com/user-attachments/assets/390b055d-0906-483b-b94a-f03a52c3df9b)
+
+> Figures 2.1 + 2.2 + 2.3 + 2.4: Screenshots of the output of the “sh ip route” command being run on the Border, Datacenter, East, and West Routers. This shows that each network has been successfully added to each router’s routing table via OSPF.
