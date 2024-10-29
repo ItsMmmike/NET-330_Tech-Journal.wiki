@@ -61,6 +61,38 @@ copy run start
 ### Datacenter Router Configuration
 ```bash
 
+# Configuring Router Hostname
+ena
+conf t
+hostname Mike_DataCenter-Router3
+
+# Configure Interfaces
+int gi0/0 # (to East)
+ip address 10.6.1.21 255.255.255.252
+no shut
+
+int gi0/1 # (to West)
+ip address 10.6.1.33 255.255.255.252
+no shut
+
+int gi0/2 # (to Border)
+ip address 10.6.1.2 255.255.255.248
+no shut
+end
+
+# Configure Routing/OSPF
+enable
+conf t
+ip routing
+router ospf 1
+network 10.6.1.0 0.0.0.7 area 0
+network 10.6.1.20 0.0.0.3 area 0
+network 10.6.1.32 0.0.0.3 area 0
+
+# Save Configuration
+end
+enable
+copy run start
 
 ```
 
