@@ -96,9 +96,72 @@ copy run start
 
 ```
 
+### East Router Config
+```bash
+
+# Configure hostname
+Enable
+Conf t
+Hostname Mike_East-Router2
+
+# Configure Interfaces
+Int gi0/0 # (to datacenter)
+Ip address 10.6.1.22 255.255.255.252
+No shut
+
+Int gi0/1 # (East-Net)
+Ip address 10.6.20.1 255.255.255.0
+No shut
+end
+
+# Configure Routing/OSPF
+Enable
+Conf t
+Ip routing
+Router ospf 1
+Network 10.6.20.0 0.0.0.255 area 0
+Network 10.6.1.20 0.0.0.3 area 0
+
+# Save config
+End
+Enable
+Copy run start
+
+```
+
+### West Router Config
+```bash
+
+# Configure hostname
+Enable
+Conf t
+Hostname Mike_West-Router4
+
+# Configure Interfaces
+Int gi0/0 # (to datacenter)
+Ip address 10.6.1.34 255.255.255.252
+No shut
+
+Int gi0/1 # (West-Net)
+Ip address 10.6.40.1 255.255.255.0
+No shut
+end
+
+# Configure Routing/OSPF
+Enable
+Conf t
+Ip routing
+Router ospf 1
+Network 10.6.40.0 0.0.0.255 area 0
+Network 10.6.1.32 0.0.0.3 area 0
 
 
+# Save config
+End
+Enable
+Copy run start
 
+```
 
 ===
 ## Deliverables:
