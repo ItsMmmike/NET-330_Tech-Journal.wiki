@@ -30,5 +30,43 @@ West | 10.6.40.0 | 255.255.255.0 | 10.6.40.1 | West-Router
 ### Note-Title-Goes-Here
 (info here)
 
+### Border Router Configuration
+```bash
+
+# Configuring Router Hostname
+ena
+conf t
+hostname Mike_Border-Router1
+
+# Configure Interface
+int gi0/0 # (to datacenter)
+ip address 10.6.1.1 255.255.255.248
+no shut
+end
+
+# Configure Routing/OSPF
+enable
+conf t
+ip routing
+router ospf 1 # Enables OSPF with Process ID 1
+network 10.6.1.0 0.0.0.7 area 0 # Configures OSPF Network Advertisement on Area 0
+
+# Save Configuration
+end
+enable
+copy run start
+
+```
+
+### Datacenter Router Configuration
+```bash
+
+
+```
+
+
+
+
+
 ===
 ## Deliverables:
