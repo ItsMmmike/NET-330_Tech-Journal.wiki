@@ -27,9 +27,6 @@ West | 10.6.40.0 | 255.255.255.0 | 10.6.40.1 | West-Router
 ===
 ## Working Notes/Documentation:
 
-### Note-Title-Goes-Here
-(info here)
-
 ### Border Router Configuration
 ```bash
 
@@ -165,3 +162,5 @@ Copy run start
 
 ===
 ## Deliverables:
+
+### Deliverable 1:
