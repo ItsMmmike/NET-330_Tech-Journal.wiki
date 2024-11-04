@@ -9,7 +9,9 @@ In this lab, we add upon our environment from Challenge 1 by using BGP in order 
 
 ## Objective:
 The completed lab environment should look similar to below:
-(Screenshot)
+
+![image](https://github.com/user-attachments/assets/9009e0ee-a960-42ee-9502-aec653ef4546)
+
 
 ===
 ## Working Notes/Documentation:
@@ -197,14 +199,18 @@ copy run start
 ===
 ## Deliverables:
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/a615eaa9-afcf-4e73-83ac-cab1d22c6fb0)
+
 > Screenshot of the "sh ip route" command being run on the Pacific ISP Router to show the current Routing Table
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/f85d75c5-19da-4da8-b621-3e38c40067d6)
+
 > Screenshot of the "sh ip route" command being run on the Vermont ISP Router to show the current Routing Table
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/87b754ed-876e-4715-8fea-d59689c44978)
+
 > Screenshot of the "sh ip route" command being run on the BTV-Router Router to show the current Routing Table
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/ad52ba55-4f57-4c1a-bf28-5e75ef1ea5b0)
+
 > Screenshot of the "Customer PC" (10.200.24.2) successfully pinging the "Data-Center Workstation" (172.16.6.2)
