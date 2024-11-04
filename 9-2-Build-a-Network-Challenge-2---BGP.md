@@ -172,7 +172,7 @@ Int se0/1/0 # (to Pacific-ISP)
 Ip address 192.168.3.2 255.255.255.252
 No shut
 
-Int fa0/1 # (to Customer_Co-Net)
+Int fa0/0 # (to Customer_Co-Net)
 Ip address 10.200.24.1 255.255.255.0
 No shut
 
