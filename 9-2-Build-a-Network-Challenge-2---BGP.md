@@ -103,7 +103,7 @@ Router bgp 2054
 
 # Configure BGP Peers
 Conf t
-neighbor 192.168.1.2 remote-as 1010
+neighbor 192.168.1.1 remote-as 1010
 neighbor 192.168.3.2 remote-as 34908
 neighbor 192.168.4.2 remote-as 5132
 
