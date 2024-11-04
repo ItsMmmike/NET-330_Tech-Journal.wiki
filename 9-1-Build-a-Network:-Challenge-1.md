@@ -11,7 +11,7 @@
 ## Objective:
 The completed lab environment should look similar to below:
 
-![image](https://github.com/user-attachments/assets/f4f93e51-08c4-43ee-8355-d9ba1be002b1)
+![image](https://github.com/user-attachments/assets/94212cf9-217b-4350-ab1b-c8e193adf181)
 
 ===
 ## Working Notes/Documentation:
