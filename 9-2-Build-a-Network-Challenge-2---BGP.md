@@ -160,7 +160,7 @@ enable
 copy run start
 ```
 
-### Partner Co Router Config
+### Customer Co Router Config
 ```bash
 # Configure Hostname 
 Enable
