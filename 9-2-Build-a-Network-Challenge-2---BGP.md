@@ -57,12 +57,12 @@ Conf t
 Hostname Mike_Vermont-ISP
 
 # Configure Interfaces
-Int fa0/0 # (to Burlington-BTV)
-Ip address 192.168.2.1 255.255.255.252
+Int fa0/0 (to Pacific-ISP)
+Ip address 192.168.1.1 255.255.255.252
 No shut
 
-Int fa0/1 (to Pacific-ISP)
-Ip address 192.168.1.1 255.255.255.252
+Int fa0/1 # (to Burlington-BTV)
+Ip address 192.168.2.1 255.255.255.252
 No shut
 
 # Configure Routing/BGP
