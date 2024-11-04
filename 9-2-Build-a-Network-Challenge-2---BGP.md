@@ -152,7 +152,7 @@ neighbor 192.168.3.1 remote-as 2054
 # Configure BGP Advertise Networks
 Conf t
 Network 192.168.3.0 mask 255.255.255.252 # (to Pacific)
-### Test if needed --> Network 10.15.6.0 mask 255.255.255.0 # (to Partner_Co-Net)
+Network 10.15.6.0 mask 255.255.255.0 # (to Partner_Co-Net)
 
 # Save Configuration
 end
@@ -186,7 +186,7 @@ neighbor 192.168.4.1 remote-as 2054
 # Configure BGP Advertise Networks
 Conf t
 Network 192.168.4.0 mask 255.255.255.252 # (to Pacific)
-### Test if needed --> Network 10.200.24.0 mask 255.255.255.0 # (to Customer_Co-Net)
+Network 10.200.24.0 mask 255.255.255.0 # (to Customer_Co-Net)
 
 # Save Configuration
 end
