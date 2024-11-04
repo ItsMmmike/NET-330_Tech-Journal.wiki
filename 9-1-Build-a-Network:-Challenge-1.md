@@ -112,7 +112,21 @@ conf t
 hostname Mike_MTL-Router
 
 # Configure Interfaces
-int <interface> # (to <destination>)
+int fa0/0 # (to Montreal-Net)
+ip address 172.16.20.1 255.255.255.0
+no shut
+
+int se0/1/0 # (to BTV-Router)
+ip address 172.16.0.2 255.255.255.252
+no shut
+
+# Configure Routing/OSPF
+ena
+conf t
+ip routing
+router ospf 1
+network 172.16.0.0 0.0.0.3 area 0
+network 172.16.20.0 0.0.0.255 area 0
 
 # Save Configuration
 end
