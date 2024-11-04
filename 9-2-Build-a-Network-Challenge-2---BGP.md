@@ -145,7 +145,7 @@ neighbor 192.168.3.1 remote-as 2054
 
 # Configure BGP Advertise Networks
 Conf t
-Network 192.168.1.0 mask 255.255.255.252 # (to Pacific)
+Network 192.168.3.0 mask 255.255.255.252 # (to Pacific)
 ### Test if needed --> Network 10.15.6.0 mask 255.255.255.0 # (to Partner_Co-Net)
 
 # Save Configuration
@@ -156,14 +156,37 @@ copy run start
 
 ### Partner Co Router Config
 ```bash
+# Configure Hostname 
+Enable
+Conf t
+Hostname “Mike_Customer-Co-Router”
 
+# Configure Interfaces
+Int se0/1/0 # (to Pacific-ISP)
+Ip address 192.168.3.2 255.255.255.252
+No shut
+
+Int fa0/1 # (to Customer_Co-Net)
+Ip address 10.200.24.1 255.255.255.0
+No shut
+
+# Configure Routing/BGP
+Router bgp 5132
+
+# Configure BGP Peer
+Conf t
+neighbor 192.168.4.1 remote-as 2054
+
+# Configure BGP Advertise Networks
+Conf t
+Network 192.168.4.0 mask 255.255.255.252 # (to Pacific)
+### Test if needed --> Network 10.200.24.0 mask 255.255.255.0 # (to Customer_Co-Net)
 
 # Save Configuration
 end
 enable
 copy run start
 ```
-
 
 ===
 ## Deliverables:
