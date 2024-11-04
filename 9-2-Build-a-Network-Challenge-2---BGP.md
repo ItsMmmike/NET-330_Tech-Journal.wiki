@@ -48,7 +48,7 @@ copy run start
 # Configure Hostname 
 Enable
 Conf t
-Hostname “Mike_Vermont-ISP”
+Hostname Mike_Vermont-ISP
 
 # Configure Interfaces
 Int fa0/0 # (to Burlington-BTV)
@@ -83,7 +83,7 @@ copy run start
 # Configure Hostname 
 Enable
 Conf t
-Hostname “Mike_Pacific-ISP”
+Hostname Mike_Pacific-ISP
 
 # Configure Interfaces
 Int fa0/0 # (to Vermont-ISP)
@@ -125,7 +125,7 @@ copy run start
 # Configure Hostname 
 Enable
 Conf t
-Hostname “Mike_Partner-Co-Router”
+Hostname Mike_Partner-Co-Router
 
 # Configure Interfaces
 Int fa0/0 # (to Pacific-ISP)
@@ -159,7 +159,7 @@ copy run start
 # Configure Hostname 
 Enable
 Conf t
-Hostname “Mike_Customer-Co-Router”
+Hostname Mike_Customer-Co-Router
 
 # Configure Interfaces
 Int se0/1/0 # (to Pacific-ISP)
