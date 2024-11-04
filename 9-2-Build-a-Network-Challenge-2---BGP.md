@@ -28,6 +28,12 @@ router ospf 1
 default-information originate # Config used to send default route to all OSPF Area Routers
 exit
 
+# Configure Interface
+int fa0/1 # (to Vermont-ISP)
+ip address 192.168.2.2 255.255.255.252
+no shut
+exit
+
 # Configure Routing/BGP
 ena
 conf t
