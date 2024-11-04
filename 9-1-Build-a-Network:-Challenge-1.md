@@ -138,11 +138,14 @@ copy run start
 ===
 ## Deliverables:
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/f2ca189a-0675-43f1-8e31-d814e99504fd)
+
 > Screenshot of the "sh ip route" command being run on the BTV-Router to show the current Routing Table
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/669e50a4-c71c-4ebd-99d8-047b5445f95a)
+
 > Screenshot of the "sh ip route" command being run on the MTL-Router to show the current Routing Table
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/63f6f2b1-8933-49c2-bb11-ed33acb1ae23)
+
 > Screenshot of the "User Laptop" (172.16.5.2) successfully pinging the "Montreal Laptop" (172.16.20.2)
