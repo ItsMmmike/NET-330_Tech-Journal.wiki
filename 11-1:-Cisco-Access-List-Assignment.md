@@ -55,7 +55,8 @@ ip access-list extended <ACL-Name_2-Goes-Here>
 
 ## Examples Rules
 deny tcp host 10.0.1.1 host 10.0.1.2 eq 80 # Denies TCP/80 Traffic from source ip to destination ip
-deny tcp 10.0.17.0 0.0.0.255 10.0.1.0 0.0.0.255 eq 23 # --> Denies TCP/23 Traffic from source net to destination net
+deny tcp 10.0.17.0 0.0.0.255 10.0.1.0 0.0.0.255 eq 23 # Denies TCP/23 Traffic from source net to destination net
+deny ip 10.0.30.0 0.0.0.255 host 192.168.1.1 # Denies IP traffic from source network to specified host IP address
 permit ip any any # Overrides the default "Deny All" Rule --> Allows IP traffic from any source to any destination
 exit
 
