@@ -8,8 +8,17 @@ In this lab, we use a guided Packet Tracer Activity to learn how to configure st
 * Packet Tracer Activity Starter File
 
 ## Objective:
-(brief lab details here)
-(Screenshot)
+* For this activity, we are to complete the ACL configuration for Routers 2 and 3 (*as shown in the provided network below)
+
+![image](https://github.com/user-attachments/assets/c357ce45-a676-413f-9ff4-c771149942ba)
+
+
+
+* Additionally, the completed Activity Results should look similar to below:
+
+![image](https://github.com/user-attachments/assets/a3f33aae-3780-40ff-a732-636299256054)
+
+
 
 ===
 ## Working Notes/Documentation:
@@ -69,3 +78,32 @@ ip access-group <ACL-Name_2-Goes-Here> <in/out>
 
 ===
 ## Deliverables:
+
+### Bonus Deliverable 1:
+![image](https://github.com/user-attachments/assets/395c117e-dd5f-4f92-8c8c-7bbeea2439f0)
+
+![image](https://github.com/user-attachments/assets/99083d6e-2df5-480c-adb0-5f26eb267cff)
+
+> Screenshots of the configuration used to deny network access from the ISP Net from reaching the File Server (192.168.20.210)
+
+![image](https://github.com/user-attachments/assets/ac51ff6d-9469-4c95-8e14-714eb789e7f7)
+
+> Screenshot of the ISP Router (200.200.200.2) being unable to ping to the File Server (192.168.20.210)
+
+
+### Bonus Deliverables 2 + 3:
+
+![image](https://github.com/user-attachments/assets/f68878cf-727c-404b-b2bc-1a464cc6d6ef)
+
+![image](https://github.com/user-attachments/assets/7c9c7b74-2a65-4baa-a0d9-66434cb894af)
+
+
+> Screenshots of the configuration used to allow Mail and Web Access to the Mail (192.168.20.200) and Web (192.168.20.201) Servers respectively
+
+![image](https://github.com/user-attachments/assets/2efa7841-e7dd-4a98-a0bb-1809b1dbbd19)
+
+> Screenshot of PC1 successfully able to connect to the Mail Server using telnet on TCP port 25 + successful pings to the File Server
+
+![image](https://github.com/user-attachments/assets/2dc23e15-9249-41e1-b47c-c3a70565bdf4)
+
+> Screenshot of PC1 successfully able to connect to the Web Server via HTTP on TCP port 80
