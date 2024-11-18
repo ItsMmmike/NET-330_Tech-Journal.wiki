@@ -29,7 +29,25 @@ Middlebury College | Fa0/1 (to internal) | 2001:1890:139D::/64
 
 ```bash
 # Configuring IPv6 Network Prefix for the Router's Internal Networks
+ena
+conf t
+ipv6 general-prefix <prefix-name (ex. "champ-pre")> <prefix-ID (ex. "x:x:x:x::/64")>
 
+# Enable IPv6 Local Routing
+ena
+conf t
+ipv6 unicast-routing
+
+# Configure Interface w/ new IPv6 Network Prefix
+int fa0/1
+ipv6 address <prefix-name> ::1/64
+no shut
+
+```
+
+### Configuring IPv6 Network Host/PC using SLAAC
+```bash
+# 
 ```
 
 ===
