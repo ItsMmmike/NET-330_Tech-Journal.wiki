@@ -40,15 +40,18 @@ ipv6 unicast-routing
 
 # Configure Interface w/ new IPv6 Network Prefix
 int fa0/1
-ipv6 address <prefix-name> ::1/64
+ipv6 address x:x:x:x::1/64
 no shut
 
 ```
 
 ### Configuring IPv6 Network Host/PC using SLAAC
-```bash
-# 
-```
+* On each Workstation, enable Automatic IPv6 Configuration
+  * This will allow the system to obtain the necessary IPv6 Network Prefix from the Default Gateway as well as assign its own IPv6 address via SLAAC
+
+![image](https://github.com/user-attachments/assets/56d7de4d-bb40-4e85-8641-1554107b21ad)
+
+![image](https://github.com/user-attachments/assets/a3406d96-e6eb-4194-bd70-42678dc625f9)
 
 ===
 ## Deliverables:
