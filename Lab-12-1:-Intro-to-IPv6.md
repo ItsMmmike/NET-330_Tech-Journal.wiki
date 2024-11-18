@@ -47,7 +47,7 @@ no shut
 # Configure Outbound Interface (to VTEL ISP)
 int fa0/0
 ipv6 address autoconfig
-ipv6 rip process2 enable # --> Enables IPv6 RIP Routing
+ipv6 rip process1 enable # --> Enables IPv6 RIP Routing
 no shut
 
 # Verify Correct IPv6 Address for VTEL ISP
