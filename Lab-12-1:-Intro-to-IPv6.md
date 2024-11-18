@@ -1,4 +1,4 @@
-# Lab-Title
+# Intro to IPv6
 
 ## Purpose:
 * In this lab, we learn how to configure IPv6 within a small enterprise network environment such that several company networks are able to ping each other using their assigned IPv6 addresses.
