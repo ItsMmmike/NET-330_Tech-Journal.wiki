@@ -14,13 +14,23 @@
 
 * Additionally, the following network table was used to help configure this environment:
 
-(Table_Here)
+Router | Interface | IPv6 Network Prefix
+-- | -- | --
+VTEL ISP | Fa0/0 | 1800:2200:185::/64
+Champlain College | Fa0/1 (to internal) | 2620:E4:C000::/64
+Middlebury College | Fa0/1 (to internal) | 2001:1890:139D::/64
+
 
 ===
 ## Working Notes/Documentation:
 
-### Note-Title-Goes-Here
-(info here)
+### Configuring IPv6 Networking for Champlain/Middlebury Routers
+* Repeat the following commands for each Router:
+
+```bash
+# Configuring IPv6 Network Prefix for the Router's Internal Networks
+
+```
 
 ===
 ## Deliverables:
