@@ -40,7 +40,7 @@ ipv6 unicast-routing
 
 # Configure Interface w/ new IPv6 Network Prefix
 int fa0/1
-ipv6 address x:x:x:x::1/64
+ipv6 address <x:x:x:x::1/64>
 ipv6 rip process1 enable # --> Enables IPv6 RIP Routing
 no shut
 
