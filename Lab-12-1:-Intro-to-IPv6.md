@@ -99,7 +99,7 @@ show ipv6 route
 ===
 ## Deliverables:
 
-### Deliverable 1: Screenshots of the "show ipv6 route" command being run on all 3 lab Routers (Champlain, Middlebury, and VTEL Routers) to show that the IPv6 RIP routes were properly configured.
+### Deliverable 1:
 
 ![{52A13CEE-F23C-419B-8E3B-5E2D53ABBE62}](https://github.com/user-attachments/assets/51123d07-4c3e-4b9d-91de-170d8ae3d5bb)
 
@@ -107,6 +107,10 @@ show ipv6 route
 
 ![{ED0701EF-5C7F-4EBF-B3F5-57025C064A5B}](https://github.com/user-attachments/assets/8f2e24c2-b782-460e-952c-a93dfc8ba807)
 
-### Deliverable 2: Screenshot of a successful ipv6 ping between the Champlain (2620:e4:c000:0:200:cff:fe92:1dcd) and Middlebury Hosts (2001:1890:139d:0:202:17ff:fed9:e22b)
+> ^^ Screenshots of the "show ipv6 route" command being run on all 3 lab Routers (Champlain, Middlebury, and VTEL Routers) to show that the IPv6 RIP routes were properly configured.
+
+### Deliverable 2:
 
 ![{32F7B3F8-5348-4742-B830-DE32BF012795}](https://github.com/user-attachments/assets/1eec4b80-0ffc-4496-b8f3-218eded00228)
+
+> ^^ Screenshot of a successful ipv6 ping between the Champlain (2620:e4:c000:0:200:cff:fe92:1dcd) and Middlebury Hosts (2001:1890:139d:0:202:17ff:fed9:e22b)
